@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.pkl
+*.h5
+venv/
+.env
+fraud_system.db
+.ipynb_checkpoints/
+.csv
+.db

@@ -1,0 +1,348 @@
+# Enterprise Fraud Detection System
+
+## 🚀 Overview
+
+The **Enterprise Fraud Detection System** is an advanced AI-powered fintech security platform designed to detect fraudulent financial transactions in real time using machine learning, deep learning, anomaly detection, and enterprise workflow management.
+
+This platform combines:
+- AI-based fraud prediction
+- Real-time fraud monitoring
+- Fraud investigation workflows
+- Role-based enterprise dashboards
+- REST API services
+- Analyst management systems
+- Intelligent fraud analytics
+
+The system is built with a production-style architecture using **Streamlit**, **FastAPI**, **XGBoost**, **TensorFlow**, **SQLite**, and **Plotly**.
+
+---
+
+# 🧠 Key Features
+
+## 🔍 AI Fraud Detection Engine
+- Ensemble AI fraud prediction
+- XGBoost fraud model
+- Random Forest classifier
+- Deep Learning fraud detector
+- Isolation Forest anomaly detection
+- Fraud confidence scoring
+- Hybrid AI risk analysis
+
+---
+
+## 📡 Real-Time Fraud Monitoring
+- Live transaction monitoring
+- Auto-refresh dashboard
+- Fraud alert feed
+- Real-time analytics
+- Suspicious activity tracking
+- Fraud trend monitoring
+
+---
+
+## 🛠️ Enterprise Workflow System
+- Fraud case management
+- Investigation workflow
+- Analyst assignment system
+- Fraud resolution tracking
+- Investigation notes
+- Priority-based fraud handling
+
+---
+
+## 👥 Role-Based Access Control (RBAC)
+
+### Admin
+- Full platform control
+- User management
+- Fraud monitoring
+- Analyst management
+- System analytics
+
+### Fraud Analyst
+- Assigned fraud investigations
+- Case updates
+- Investigation notes
+- Analyst analytics dashboard
+
+### User
+- Fraud prediction access
+- Prediction history
+- Analytics dashboard
+
+---
+
+## 🔔 Notification Center
+- Fraud alert notifications
+- Analyst assignment notifications
+- Real-time notification feed
+- Read/unread notification tracking
+
+---
+
+## 📊 AI Insights Engine
+- High-risk user detection
+- Fraud intelligence analytics
+- Suspicious pattern detection
+- AI-generated recommendations
+- Fraud trend analysis
+- Executive AI summary
+
+---
+
+## 🌐 REST API Backend
+- FastAPI integration
+- Swagger API documentation
+- Real-time prediction endpoint
+- JSON schema validation
+- Production-style API architecture
+
+---
+
+# 🏗️ System Architecture
+
+```text
+User/Analyst/Admin
+        │
+        ▼
+ Streamlit Frontend
+        │
+        ▼
+ FastAPI REST API
+        │
+        ▼
+ AI Ensemble Engine
+ ├── XGBoost
+ ├── Random Forest
+ ├── Deep Learning
+ └── Isolation Forest
+        │
+        ▼
+ SQLite Database
+        │
+        ▼
+ Real-Time Monitoring & Analytics
+```
+
+---
+
+# 🧰 Tech Stack
+
+## Frontend
+- Streamlit
+- Plotly
+- Pandas
+
+## Backend
+- FastAPI
+- SQLite
+
+## Machine Learning
+- Scikit-learn
+- XGBoost
+- TensorFlow/Keras
+- Isolation Forest
+
+## Visualization
+- Plotly Express
+- Matplotlib
+
+## Authentication
+- bcrypt
+
+---
+
+# 📂 Project Structure
+
+```text
+Enterprise-Fraud-Detection-System/
+│
+├── app.py
+├── api.py
+├── requirements.txt
+├── README.md
+├── .gitignore
+│
+├── src/
+│   ├── auth.py
+│   ├── database.py
+│   ├── simulator.py
+│   ├── advanced_train.py
+│
+├── model/
+│
+├── data/
+│
+├── reports/
+
+```
+
+---
+
+# ⚙️ Installation
+
+## 1️⃣ Clone Repository
+
+```bash
+git clone https://github.com/YOUR_USERNAME/Enterprise-Fraud-Detection-System.git
+
+cd Enterprise-Fraud-Detection-System
+```
+
+---
+
+## 2️⃣ Create Virtual Environment
+
+### Windows
+
+```bash
+python -m venv venv
+
+venv\Scripts\activate
+```
+
+### Linux/Mac
+
+```bash
+python3 -m venv venv
+
+source venv/bin/activate
+```
+
+---
+
+## 3️⃣ Install Dependencies
+
+```bash
+pip install -r requirements.txt
+```
+
+---
+
+# ▶️ Running The Project
+
+## Start Streamlit Dashboard
+
+```bash
+streamlit run app.py
+```
+
+---
+
+## Start FastAPI Backend
+
+```bash
+uvicorn api:app --reload
+```
+
+Open Swagger Docs:
+
+```text
+http://127.0.0.1:8000/docs
+```
+
+---
+
+## Start Live Fraud Simulator
+
+```bash
+python run_simulator.py
+```
+
+---
+
+# 🔑 Default Admin Login
+
+```text
+Username: admin
+Password: admin123
+```
+
+---
+
+# 📊 Core Functionalities
+
+| Feature | Status |
+|---|---|
+| AI Fraud Detection | ✅ |
+| Real-Time Monitoring | ✅ |
+| Fraud Alerts | ✅ |
+| Fraud Case Management | ✅ |
+| Analyst Dashboard | ✅ |
+| User Management | ✅ |
+| Notification System | ✅ |
+| FastAPI Backend | ✅ |
+| AI Insights Engine | ✅ |
+| Live Transaction Simulator | ✅ |
+
+---
+
+# 📈 AI Models Used
+
+| Model | Purpose |
+|---|---|
+| XGBoost | Fraud classification |
+| Random Forest | Ensemble learning |
+| Deep Learning Network | Complex fraud detection |
+| Isolation Forest | Anomaly detection |
+
+---
+
+# 🧠 AI Capabilities
+
+- Fraud probability scoring
+- Suspicious transaction detection
+- High-risk user analysis
+- Intelligent recommendations
+- Fraud severity categorization
+- Confidence score generation
+
+---
+
+# 🔒 Security Features
+
+- Password hashing using bcrypt
+- Role-based access control
+- Protected admin dashboard
+- Analyst workflow restrictions
+- Notification tracking
+
+---
+
+# 🚀 Future Improvements
+
+- Docker deployment
+- Kubernetes scaling
+- PostgreSQL integration
+- JWT authentication
+- Cloud deployment
+- Real-time Kafka streaming
+- Explainable AI (SHAP/LIME)
+- Multi-factor authentication
+- Email/SMS fraud alerts
+
+---
+
+# 🎯 Resume Description
+
+> Developed an Enterprise AI-Powered Fraud Detection Platform using Streamlit, FastAPI, XGBoost, TensorFlow, and SQLite with real-time fraud monitoring, AI ensemble models, analyst workflow management, fraud case tracking, notification systems, REST APIs, and intelligent fraud analytics.
+
+---
+
+# 👨‍💻 Author
+
+## Anirodh Padhy
+
+AI/ML Developer | Full Stack Enthusiast | Enterprise AI Systems
+
+GitHub:
+https://github.com/Anirodh-Padhy
+
+LinkedIn:
+www.linkedin.com/in/anirodh-padhy-ab3455315
+
+---
+
+# ⭐ If You Like This Project
+
+Give this repository a star ⭐ on GitHub.
