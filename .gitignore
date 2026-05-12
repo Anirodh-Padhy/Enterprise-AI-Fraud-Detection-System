@@ -6,5 +6,5 @@ venv/
 .env
 fraud_system.db
 .ipynb_checkpoints/
-.csv
-.db
+*.csv
+*.db
